@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>جدول نفسك</title>
+    <link rel="stylesheet" href="task.css">
+</head>
+
+<body>
+
+    <header id="heeeaad">
+        <h1>جدول نفسك</h1>
+    </header>
+
+    <div id="taskwib">
+
+        <button id="save">احفظ تقدمك</button>
+        <button id="clearAll">حذف الكل</button>
+
+        <h2 id="title">🌟 اصنع قائمة مهامك 🌟</h2>
+
+        <input id="input" type="text" placeholder="اكتب مهامك هنا">
+
+        <button id="button">جدولها</button>
+
+        <p id="message"></p>
+
+        <p>عدد المهام المسجلة: <span id="span">0</span></p>
+
+        <ol id="tasklist"></ol>
+
+    </div>
+
+    <div id="editModal">
+        <div id="editBox">
+
+            <h3>عدل اسم المهمة</h3>
+
+            <input id="editInput" type="text" placeholder="اكتب الاسم الجديد">
+
+            <div id="editBtns">
+                <button id="cancelEdit">إلغاء</button>
+                <button id="saveEdit">حفظ</button>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="task.js"></script>
+
+</body>
+</html>
